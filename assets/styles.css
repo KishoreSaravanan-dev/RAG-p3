@@ -1,0 +1,14 @@
+:root { --navy:#09111f; --card:#111b2d; --indigo:#7c83ff; --violet:#a78bfa; --text:#eef2ff; --muted:#9aa7bd; }
+html, body, [class*="css"] { font-family: Inter, Segoe UI, sans-serif; }
+.stApp { background: radial-gradient(circle at 70% 0%, #162142 0, #09111f 38%, #070d18 100%); color: var(--text); }
+section[data-testid="stSidebar"] { background: rgba(8,15,29,.96); border-right:1px solid rgba(255,255,255,.06); }
+[data-testid="stHeader"] { background: transparent; }
+.brand-mark { width:44px; height:44px; display:grid; place-items:center; border-radius:14px; background:linear-gradient(135deg,#6d72f7,#a78bfa); color:white; font-size:24px; box-shadow:0 10px 30px rgba(124,131,255,.25); margin-bottom:8px; }
+.sidebar-divider { height:1px; background:rgba(255,255,255,.08); margin:18px 0; }
+div[data-testid="stMetric"] { background:linear-gradient(145deg,rgba(22,34,57,.92),rgba(14,24,43,.92)); border:1px solid rgba(255,255,255,.07); border-radius:16px; padding:18px; box-shadow:0 12px 30px rgba(0,0,0,.12); }
+[data-testid="stExpander"] { background:var(--card); border:1px solid rgba(255,255,255,.07); border-radius:12px; }
+.stChatMessage { background:rgba(17,27,45,.82); border:1px solid rgba(255,255,255,.06); border-radius:16px; }
+.stButton > button { border-radius:10px; border:1px solid rgba(167,139,250,.25); background:linear-gradient(135deg,rgba(109,114,247,.18),rgba(167,139,250,.12)); color:var(--text); }
+.stButton > button:hover { border-color:#8b91ff; box-shadow:0 8px 22px rgba(124,131,255,.16); }
+[data-testid="stDataFrame"] { border-radius:12px; overflow:hidden; }
+hr { border-color:rgba(255,255,255,.07); }

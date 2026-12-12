@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+storage/*.index
+storage/*.json
+storage/__pycache__/
+reports/*.csv
+data/uploads/*
+*.zip
+.DS_Store
