@@ -1,0 +1,16 @@
+id,question,expected_answer,expected_source,retrieved_sources,hit_at_k,reciprocal_rank,answer_correct,status,retrieval_time_seconds,generation_time_seconds
+1,What is the minimum attendance required for semester examinations?,75 percent,02_attendance_policy.md,02_attendance_policy.md | 03_examination_regulations.md | 04_placement_guidelines.md,1,1.0,1,PASS,0.0619,0.0
+2,What pass mark is required in a theory paper?,40 percent,03_examination_regulations.md,03_examination_regulations.md | 01_admission_guidelines.md | 06_scholarship_information.md,1,1.0,1,PASS,0.0158,0.0
+3,How many books may a student borrow?,Four books,05_library_policies.md,05_library_policies.md | 02_attendance_policy.md | 06_scholarship_information.md,1,1.0,1,PASS,0.0318,0.0
+4,What is the library overdue fine?,Rs. 5 per book per day,05_library_policies.md,05_library_policies.md | 03_examination_regulations.md | 06_scholarship_information.md,1,1.0,1,PASS,0.025,0.0
+5,What marks are needed to register for placement?,At least 60 percent aggregate and no active backlogs,04_placement_guidelines.md,04_placement_guidelines.md | 01_admission_guidelines.md | 03_examination_regulations.md,1,1.0,1,PASS,0.0676,0.0
+6,When does placement registration close?,30 days before the first campus recruitment drive,04_placement_guidelines.md,04_placement_guidelines.md | 07_hostel_regulations.md | 08_frequently_asked_questions.md,1,1.0,1,PASS,0.0483,0.0001
+7,What is the application deadline for admission?,May 31,01_admission_guidelines.md,01_admission_guidelines.md | 04_placement_guidelines.md | 06_scholarship_information.md,1,1.0,1,PASS,0.0256,0.0
+8,How much is the admission application fee?,"Rs. 1,500",01_admission_guidelines.md,01_admission_guidelines.md | 06_scholarship_information.md | 03_examination_regulations.md,1,1.0,1,PASS,0.0269,0.0001
+9,What scholarship covers 50 percent of tuition fees?,The merit scholarship,06_scholarship_information.md,06_scholarship_information.md | 02_attendance_policy.md | 01_admission_guidelines.md,1,1.0,1,PASS,0.0266,0.0
+10,What is the hostel weekday return time?,9:30 PM,07_hostel_regulations.md,07_hostel_regulations.md | 04_placement_guidelines.md | 05_library_policies.md,1,1.0,1,PASS,0.0262,0.0
+11,How long can borrowed books be kept?,14 days,05_library_policies.md,05_library_policies.md | 03_examination_regulations.md | 07_hostel_regulations.md,1,1.0,1,PASS,0.0339,0.0
+12,Within how many days must revaluation applications be submitted?,10 working days,03_examination_regulations.md,04_placement_guidelines.md | 03_examination_regulations.md | 08_frequently_asked_questions.md,1,0.5,1,PASS,0.0444,0.0
+13,What documents are required for need-based aid?,Family income proof and a minimum 70 percent academic score,06_scholarship_information.md,06_scholarship_information.md | 01_admission_guidelines.md | 02_attendance_policy.md,1,1.0,1,PASS,0.036,0.0
+14,How can a student obtain a duplicate identity card?,Apply through the student office with proof and pay Rs. 200,08_frequently_asked_questions.md,08_frequently_asked_questions.md | 03_examination_regulations.md | 02_attendance_policy.md,1,1.0,1,PASS,0.0226,0.0
+15,What is the college policy on bringing pets to campus?,No answer in the documents,none.md,02_attendance_policy.md | 04_placement_guidelines.md | 06_scholarship_information.md,0,0.0,0,FAIL,0.0281,0.0

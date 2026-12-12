@@ -5,7 +5,6 @@ __pycache__/
 storage/*.index
 storage/*.json
 storage/__pycache__/
-reports/*.csv
 data/uploads/*
 *.zip
 .DS_Store
